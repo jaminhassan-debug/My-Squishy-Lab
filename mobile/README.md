@@ -51,8 +51,12 @@ Rainbow and unicorn charms are available in the Charms category while adding fil
 
 ## Full drawing space update
 
-Dream Mould Studio fills the viewport. The complete rectangular canvas accepts drawing, including its edges. Full drawing space hides the controls while sketching; Show studio controls returns to naming and making. Portrait/landscape changes fit outlines without stretching them. Saved moulds are in the expandable Your custom moulds section. This update adds drawing space; full-colour foam toys are a separate proposed feature.
+Dream Mould Studio fills the viewport. The complete rectangular canvas accepts drawing, including its edges. Full drawing space hides the controls while sketching; Show studio controls returns to naming and making. Portrait/landscape changes fit outlines without stretching them. Saved moulds are in the expandable Your custom moulds section. The outline tools remain available alongside the picture-first foam creation mode.
 
 ## Paint & Squish
 
-Open Dream Mould Studio, unlock free play, then Paint & Squish. Use an original axolotl, piglet or unicorn starter, or draw an outline first and choose My outline. Paint with brushes, fill connected colour areas, erase to the base colour, change the base and undo/redo. Bring to life creates a foam toy in the play scene. Finish and Save keep the artwork and chosen toy name on the shelf and in backups. Paint is local bounded vector data with no uploads or generation charges. The texture is attached to rest coordinates in both WebGL and the Canvas fallback.
+Open Dream Mould Studio, unlock free play, then Draw & Colour a Picture. Draw the full picture on blank paper, or edit an optional axolotl, piglet or unicorn picture starter. The mould is derived at the end. Paint with brushes, fill connected colour areas, erase to the base colour, change the base and undo/redo. Bring to life creates a foam toy in the play scene. Finish and Save keep the artwork and chosen toy name on the shelf and in backups. Paint is local bounded vector data with no uploads or generation charges. The texture is attached to rest coordinates in both WebGL and the Canvas fallback.
+
+## Picture-first creation update
+
+Draw, Colour & Squish starts on blank paper. The player draws and colours the entire picture before manufacturing. The final painted pixels determine a concave outer contour and custom mould. Closed line drawings get a solid foam interior. Editable picture starters are optional and never clip additional brush strokes. Erasing changes the detected edge. Separate substantial painted parts must be joined to form one toy; the game gives a recoverable explanation and keeps the picture. Check final outline previews the detected boundary. Existing version-1 painted toys remain supported.
