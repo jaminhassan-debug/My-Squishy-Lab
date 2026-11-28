@@ -46,7 +46,7 @@ function create(){if(!globalThis.document?.createElement)return null;const canva
   gl.bufferData(gl.ARRAY_BUFFER,vertexData.subarray(0,length),gl.DYNAMIC_DRAW);
   const bodyCount=items.length*3;
   const drawBody=()=>gl.drawArrays(gl.TRIANGLES,0,bodyCount);
-  for(let i=0;i<4;i++)gl.uniform3fv(uniform('u_tone'+i),rgb(appearance.tones[i]||appearance.tones[0]));gl.uniform1f(uniform('u_count'),appearance.tones.length);gl.uniform1f(uniform('u_swirl'),appearance.swirl?1:0);gl.uniform1f(uniform('u_angle'),recipe.swirlAngle||0);gl.uniform1f(uniform('u_foam'),recipe.materialId==='foam'?1:0);gl.uniform1f(uniform('u_painted'),recipe.foamArt?1:0);gl.uniform1f(uniform('u_hasRelief'),recipe._hasRelief?1:0);
+  for(let i=0;i<4;i++)gl.uniform3fv(uniform('u_tone'+i),rgb(appearance.tones[i]||appearance.tones[0]));gl.uniform1f(uniform('u_count'),appearance.tones.length);gl.uniform1f(uniform('u_swirl'),appearance.swirl?1:0);gl.uniform1f(uniform('u_angle'),recipe.swirlAngle||0);gl.uniform1f(uniform('u_foam'),recipe._surfaceRoughness??(recipe.materialId==='foam'?1:0));gl.uniform1f(uniform('u_painted'),recipe.foamArt?1:0);gl.uniform1f(uniform('u_hasRelief'),recipe._hasRelief?1:0);
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,reliefTexture);gl.uniform1i(uniform('u_relief'),0);gl.uniform2fv(uniform('u_grid'),recipe._artGrid||[3,2]);gl.uniform1f(uniform('u_shape'),recipe._artFrame??Math.max(0,['cube','star','heart','cloud','bear','blob'].indexOf(recipe.mouldId)));gl.uniform4fv(uniform('u_bounds'),recipe._bodyBounds||[-1,-1,2,2]);
   // 1: opaque scattering body + silhouette. 2: true3D interiors. 3: glossy front skin.
   gl.uniform1f(uniform('u_layer'),0);
