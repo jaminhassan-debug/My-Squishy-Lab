@@ -52,3 +52,7 @@ Rainbow and unicorn charms are available in the Charms category while adding fil
 ## Full drawing space update
 
 Dream Mould Studio fills the viewport. The complete rectangular canvas accepts drawing, including its edges. Full drawing space hides the controls while sketching; Show studio controls returns to naming and making. Portrait/landscape changes fit outlines without stretching them. Saved moulds are in the expandable Your custom moulds section. This update adds drawing space; full-colour foam toys are a separate proposed feature.
+
+## Paint & Squish
+
+Open Dream Mould Studio, unlock free play, then Paint & Squish. Use an original axolotl, piglet or unicorn starter, or draw an outline first and choose My outline. Paint with brushes, fill connected colour areas, erase to the base colour, change the base and undo/redo. Bring to life creates a foam toy in the play scene. Finish and Save keep the artwork on the shelf and in backups. Paint is local bounded vector data with no uploads or generation charges. The texture is attached to rest coordinates in both WebGL and the Canvas fallback.
