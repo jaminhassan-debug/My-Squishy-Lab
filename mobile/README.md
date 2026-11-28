@@ -48,3 +48,7 @@ The workshop Challenges button opens three rotating daily crafting goals and eig
 Pause → Music now opens a track picker with previous/next controls and the music on/off switch. The selected track is saved in preferences and included in backups. Quiet mode and mute remain respected.
 
 Rainbow and unicorn charms are available in the Charms category while adding fillings. Shared generated artwork is used in the jars, bowl, pour, reveal, playground and saved toy renders. Their material-space attachments move with the squishy, and a rigid local orientation follows deformation instead of stretching the charm artwork.
+
+## Full drawing space update
+
+Dream Mould Studio fills the viewport. The complete rectangular canvas accepts drawing, including its edges. Full drawing space hides the controls while sketching; Show studio controls returns to naming and making. Portrait/landscape changes fit outlines without stretching them. Saved moulds are in the expandable Your custom moulds section. This update adds drawing space; full-colour foam toys are a separate proposed feature.
