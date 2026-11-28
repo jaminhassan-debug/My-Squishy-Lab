@@ -60,3 +60,7 @@ Open Dream Mould Studio, unlock free play, then Draw & Colour a Picture. Draw th
 ## Picture-first creation update
 
 Draw, Colour & Squish starts on blank paper. The player draws and colours the entire picture before manufacturing. The final painted pixels determine a concave outer contour and custom mould. Closed line drawings get a solid foam interior. Editable picture starters are optional and never clip additional brush strokes. Erasing changes the detected edge. Separate substantial painted parts must be joined to form one toy; the game gives a recoverable explanation and keeps the picture. Check final outline previews the detected boundary. Existing version-1 painted toys remain supported.
+
+## Reference preset gallery
+
+Draw, Colour & Squish includes 32 preset pictures inspired by the supplied animal, axolotl, glitter, food, cube and dumpling references. The gallery has thumbnails and category filters. Each preset is an editable starting picture: brush, fill and erase change the final image before outline detection. Stable preset IDs travel with the saved toy and backup; bundled atlas artwork is loaded before 3D play. Original reference sheets are retained unchanged under assets/references/preset-inspiration, separately from the clean original playable artwork.
