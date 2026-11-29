@@ -1,0 +1,6 @@
+{
+  "name": "my-squishy-lab",
+  "private": true,
+  "scripts": { "test": "node --test tests/*.cjs" },
+  "devDependencies": { "fake-indexeddb": "6.0.0" }
+}
