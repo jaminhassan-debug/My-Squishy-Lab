@@ -13,3 +13,6 @@
 .about-story p{max-width:none}
 .about-story h2:not(:first-of-type){margin-top:48px}
 @media(max-width:760px){.header nav{flex-wrap:wrap;gap:10px 16px}.about-hero h1{font-size:clamp(2.6rem,10.5vw,4.5rem)}}
+
+/* Editorial images retain their landscape composition on every screen. */
+.blog-figure{margin:30px 0}.article .blog-figure .cover{display:block;height:auto;max-height:none;aspect-ratio:16/9;margin:0}.blog-figure figcaption{font-size:.875rem;line-height:1.5;color:#775e81;margin-top:10px}.article-contents{font-size:1rem}.article-nav{flex-wrap:wrap}.cards .card img{aspect-ratio:16/9;object-fit:cover}
