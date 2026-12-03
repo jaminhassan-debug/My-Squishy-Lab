@@ -1,0 +1,7 @@
+{
+  "name": "bodybuilding-247-video",
+  "private": true,
+  "type": "module",
+  "scripts": { "generate": "node generate.mjs", "check": "node generate.mjs --check" },
+  "dependencies": { "@runwayml/sdk": "4.29.0" }
+}

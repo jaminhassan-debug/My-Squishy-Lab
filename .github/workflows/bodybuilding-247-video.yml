@@ -1,0 +1,59 @@
+name: Bodybuilding 247 Video
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/bodybuilding-247/start-rest-between-sets.txt'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bodybuilding-247-video
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: .github/bodybuilding-247
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: .github/bodybuilding-247/package-lock.json
+      - name: Install SDK
+        run: npm ci --ignore-scripts
+      - name: Install video renderer
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - name: Validate scene plan
+        run: npm run check
+      - name: Generate and render video
+        env:
+          RUNWAYML_API_SECRET: ${{ secrets.RUNWAYML_API_SECRET }}
+        run: npm run generate
+      - name: Save finished video
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bodybuilding-247-Video
+          retention-days: 30
+          if-no-files-found: error
+          path: |
+            .github/bodybuilding-247/output/Bodybuilding_247_Rest_Between_Sets.mp4
+            .github/bodybuilding-247/output/narration.txt
+            .github/bodybuilding-247/output/sources.txt
+      - name: Save progress for inspection
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bodybuilding-247-Progress
+          retention-days: 7
+          if-no-files-found: ignore
+          path: .github/bodybuilding-247/output/
